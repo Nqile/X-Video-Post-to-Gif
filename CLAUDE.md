@@ -16,4 +16,4 @@ Rules
 - To make a file smaller, compress it. Don't crop into the picture or cut time.
 - Leave in anything that's part of the original video, like captions or a livestream bar. Mention it.
 - If a control covers the picture and cropping it would cut the subject, keep the picture and say what's still showing.
-- Don't commit recordings or other people's clips to this repository. The only GIFs here are the demos in `docs/`.
+- Don't commit recordings or other people's clips to this repository. The only GIF here is the demo in `docs/`.

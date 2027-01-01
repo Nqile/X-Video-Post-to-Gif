@@ -97,5 +97,5 @@ If you use Claude, give it this repository and a recording, and it can do all of
 | --- | --- |
 | `make_gif.py` | The whole tool |
 | `requirements.txt` | The one Python package it needs |
-| `docs/` | The GIFs for this page and my portfolio |
+| `docs/` | The GIF for this page |
 | `CLAUDE.md` | Instructions for Claude |
