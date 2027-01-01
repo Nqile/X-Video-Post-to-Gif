@@ -2,9 +2,9 @@
 
 Turns a screen recording of a video post on X (Twitter) into a clean, looping GIF. It finds the video inside the recording, crops out X's buttons and black background, and keeps the file under a size limit.
 
-![A woman in a beanie reacts to something off camera during a livestream](docs/demo.gif)
+![A black-and-white clip of a cat yawning, then looking down](docs/meimei-yawn.gif)
 
-Made with the same steps as this project, from a 15-second screen recording. X's controls, the black borders and the rounded corners are gone. The livestream bar and comments are part of the original video, so they stay. The clip shows Tokyo Toni and belongs to its original creator.
+Made with the same steps as this project, from the first 4 seconds of a video on X. The black borders and rounded corners are gone. The clip belongs to its original creator.
 
 ## Why I made it
 
@@ -85,7 +85,7 @@ If you use Claude, give it this repository and a recording, and it can do all of
 
 ## Needs fixing
 
-- **The demo GIF isn't on Tenor yet.** Tenor's Google sign-in wasn't working on January 1, 2027. Once it's back, upload `docs/demo.gif` with the tags "stan twitter", "flop twitter" and "twitter crop", and link it here.
+- **The first GIF made this way isn't on Tenor yet.** Tenor's Google sign-in wasn't working on January 1, 2027. Once it's back, upload `docs/demo.gif` with the tags "stan twitter", "flop twitter" and "twitter crop", and link it here.
 
 ## Not built yet
 
@@ -97,5 +97,5 @@ If you use Claude, give it this repository and a recording, and it can do all of
 | --- | --- |
 | `make_gif.py` | The whole tool |
 | `requirements.txt` | The one Python package it needs |
-| `docs/` | The GIF for this page |
+| `docs/` | The GIF for this page, and the one waiting for Tenor |
 | `CLAUDE.md` | Instructions for Claude |
