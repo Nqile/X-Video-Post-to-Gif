@@ -4,7 +4,7 @@ Turns a screen recording of a video post on X (Twitter) into a clean, looping GI
 
 ![A woman in a beanie reacts to something off camera during a livestream](docs/demo.gif)
 
-Made with the same steps as this project, from a 15-second screen recording. X's controls, the black borders and the rounded corners are gone. The livestream bar and comments are part of the original video, so they stay. The clip belongs to its original creator.
+Made with the same steps as this project, from a 15-second screen recording. X's controls, the black borders and the rounded corners are gone. The livestream bar and comments are part of the original video, so they stay. The clip shows Tokyo Toni and belongs to its original creator.
 
 ## Why I made it
 
@@ -82,6 +82,10 @@ If you use Claude, give it this repository and a recording, and it can do all of
 - **Smaller files look rougher.** In one test, a heavy 10-second clip went from 111 MB to 44 MB. The picture stayed the same size, but the motion was choppier.
 - **GIFs have no sound.**
 - **Be careful with other people's clips.** Check that you're allowed to use them, and give credit.
+
+## Needs fixing
+
+- **The demo GIF isn't on Tenor yet.** Tenor's Google sign-in wasn't working on January 1, 2027. Once it's back, upload `docs/demo.gif` with the tags "stan twitter", "flop twitter" and "twitter crop", and link it here.
 
 ## Not built yet
 
