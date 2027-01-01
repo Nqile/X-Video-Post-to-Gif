@@ -85,7 +85,7 @@ If you use Claude, give it this repository and a recording, and it can do all of
 
 ## Needs fixing
 
-- **The first GIF made this way isn't on Tenor yet.** Tenor's Google sign-in wasn't working on January 1, 2027. Once it's back, upload `docs/demo.gif` with the tags "stan twitter", "flop twitter" and "twitter crop", and link it here.
+- **The beanie reaction GIF isn't on Tenor yet.** Tenor's Google sign-in wasn't working on January 1, 2027. Once it's back, upload `docs/demo.gif` with the tags "stan twitter", "flop twitter" and "twitter crop", and link it here.
 
 ## Not built yet
 
