@@ -83,10 +83,6 @@ If you use Claude, give it this repository and a recording, and it can do all of
 - **GIFs have no sound.**
 - **Be careful with other people's clips.** Check that you're allowed to use them, and give credit.
 
-## Needs fixing
-
-- **The beanie reaction GIF isn't on Tenor yet.** Tenor's Google sign-in wasn't working on January 1, 2027. Once it's back, upload `docs/demo.gif` with the tags "stan twitter", "flop twitter" and "twitter crop", and link it here.
-
 ## Not built yet
 
 - Removing a repeated intro when the recording catches the video looping. For now, trim it with `--start` and `--end`.
@@ -97,5 +93,5 @@ If you use Claude, give it this repository and a recording, and it can do all of
 | --- | --- |
 | `make_gif.py` | The whole tool |
 | `requirements.txt` | The one Python package it needs |
-| `docs/` | The GIF for this page, and the one waiting for Tenor |
+| `docs/` | The GIF for this page |
 | `CLAUDE.md` | Instructions for Claude |
